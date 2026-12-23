@@ -1,4 +1,5 @@
 plugins {
+    id 'java'
     id 'net.minecraftforge.gradle' version '[6.0,6.2)'
     id 'org.spongepowered.mixin' version '0.7.+'
 }
@@ -7,7 +8,7 @@ version = '1.0.0'
 group = 'com.jan.slabsigns'
 
 base {
-    archivesName = 'jans-signs-on-slabs-1.20.4'
+    archivesName = 'jans-signs-on-slabs-Forge-1.20.4'
 }
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
@@ -23,7 +24,7 @@ mixin {
 }
 
 repositories {
-    maven { url = 'https://spongepowered.org' }
+    maven { url = 'https://repo.' + 'spongepowered.org/repository/maven-public/' }
 }
 
 dependencies {
@@ -31,7 +32,11 @@ dependencies {
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
 
-jar {
+tasks.named('processResources', ProcessResources).configure {
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.named('jar', Jar).configure {
     manifest {
         attributes([
             "Specification-Title"     : "slabsigns",
@@ -43,4 +48,5 @@ jar {
             "MixinConfigs"            : "slabsigns.mixins.json"
         ])
     }
+    finalizedBy 'reobfJar'
 }
