@@ -3,6 +3,10 @@
 All notable changes to **Jan's Signs on Slabs** will be documented in this file.
 # Changelog
 
+## [1.0.2] - 2026-12-23
+### Fixed
+- Added missing `pack.mcmeta` (`pack_format: 22`) so Forge loads the mod cleanly without showing a `ResourcePackInfo` warning on startup.
+
 ## [1.0.1] - 2026-12-23
 ### Fixed
 - Fixed JAR packaging and Gradle build configuration so `mods.toml`, mixins, and compiled mod classes are properly bundled into the release JAR.
