@@ -1,6 +1,12 @@
 # Changelog
 
 All notable changes to **Jan's Signs on Slabs** will be documented in this file.
+# Changelog
+
+## [1.0.1] - 2026-12-23
+### Fixed
+- Fixed JAR packaging and Gradle build configuration so `mods.toml`, mixins, and compiled mod classes are properly bundled into the release JAR.
+- Updated output JAR naming to `jans-signs-on-slabs-Forge-1.20.4-1.0.1.jar`.
 
 ## [1.0.0] - 2026-12-23
 ### Added
