@@ -1,2 +1,17 @@
-# Jans-Signs-on-Slabs
-ENG: Jan's Signs on Slabs is a lightweight Minecraft 1.20.4 Forge client-side mod that lowers standing signs on bottom slabs so they sit flush instead of floating. DE:Jan's Signs on Slabs ist eine schlanke Client-Mod für Minecraft 1.20.4 (Forge), die stehende Schilder auf unteren Stufen absenkt, damit sie bündig aufliegen und nicht mehr schweben.
+# Jan's Signs on Slabs
+
+**Jan's Signs on Slabs** is a lightweight, client-side Minecraft Forge mod for **1.20.4** that fixes floating standing signs placed on bottom slabs.
+
+## What does it do?
+In vanilla Minecraft, placing a standing sign on top of a bottom-half slab leaves a 0.5-block gap, making the sign look like it's floating in mid-air. **Jan's Signs on Slabs** visually lowers the sign by half a block so it sits naturally and flush on the slab.
+
+## Features
+- **Client-side only:** Works on any vanilla or modded server without needing to be installed on the server.
+- **Lightweight:** Minimal performance impact—only adjusts sign rendering when a bottom slab is directly underneath.
+- **Vanilla-friendly:** Keeps standard hitboxes and server behavior completely intact.
+
+## Installation
+1. Install **Minecraft Forge** for **1.20.4**.
+2. Download the latest `.jar` file of **Jan's Signs on Slabs**.
+3. Drop it into your `.minecraft/mods` folder and launch the game!
+Have Fun :)
