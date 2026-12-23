@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[49,)"
+license="MIT"
+
+[[mods]]
+modId="slabsigns"
+version="1.0.0"
+displayName="Jan's Signs on Slabs"
+description='''
+Jan's Signs on Slabs is a lightweight client-side mod that lowers standing signs on bottom slabs so they sit flush instead of floating.
+'''
+
+[[dependencies.slabsigns]]
+    modId="forge"
+    mandatory=true
+    versionRange="[49,)"
+    ordering="NONE"
+    side="CLIENT"
+
+[[dependencies.slabsigns]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.4]"
+    ordering="NONE"
+    side="CLIENT"
