@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.jan.slabsigns.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "slabsigns.refmap.json",
+  "client": [
+    "SignRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
