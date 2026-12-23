@@ -1,4 +1,5 @@
-# Jan's Signs on Slabs
+# Jan's Signs on Slabs <img width="2560" height="1440" alt="2026-12-23_22 54 39" src="https://github.com/user-attachments/assets/e7dee9e7-b907-491f-bfe7-e406aceb17e6" />
+
 
 **Jan's Signs on Slabs** is a lightweight, client-side Minecraft Forge mod for **1.20.4** that fixes floating standing signs placed on bottom slabs.
 
