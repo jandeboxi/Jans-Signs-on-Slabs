@@ -1,18 +1,23 @@
 # Jan's Signs on Slabs <img width="2560" height="1440" alt="2026-12-23_22 54 39" src="https://github.com/user-attachments/assets/e7dee9e7-b907-491f-bfe7-e406aceb17e6" />
 
+A lightweight, **100% client-side** Minecraft mod that visually lowers standing signs placed on top of bottom-half slabs by **0.5 blocks** so they sit naturally on the surface instead of floating in mid-air.
 
-**Jan's Signs on Slabs** is a lightweight, client-side Minecraft Forge mod for **1.20.4** that fixes floating standing signs placed on bottom slabs.
+## ✨ Features
+- **Flush Signs on Bottom Slabs:** Eliminates the 0.5-block floating gap under standing signs placed on bottom slabs.
+- **Multi-Loader Support (1.20.4):** Available for both **Minecraft Forge** and **Fabric** (no Fabric API or extra libraries required).
+- **100% Client-Side & Multiplayer Safe:** Works seamlessly on any vanilla or modded multiplayer server without requiring server-side installation.
+- **Vanilla-Friendly:** Keeps original block hitboxes, text rendering, and gameplay mechanics completely intact.
 
-## What does it do?
-In vanilla Minecraft, placing a standing sign on top of a bottom-half slab leaves a 0.5-block gap, making the sign look like it's floating in mid-air. **Jan's Signs on Slabs** visually lowers the sign by half a block so it sits naturally and flush on the slab.
+## 📥 Installation
+1. Install **Minecraft Forge** or **Fabric** for **Minecraft 1.20.4**.
+2. Download the matching `.jar` file for your modloader from [GitHub Releases](https://github.com), **Modrinth**, or **CurseForge**:
+   - **Forge:** `jans-signs-on-slabs-Forge-1.20.4-1.0.2.jar`
+   - **Fabric:** `jans-signs-on-slabs-Fabric-1.20.4-1.0.2.jar`
+3. Place the `.jar` file into your `.minecraft/mods` folder and launch Minecraft!
 
-## Features
-- **Client-side only:** Works on any vanilla or modded server without needing to be installed on the server.
-- **Lightweight:** Minimal performance impact—only adjusts sign rendering when a bottom slab is directly underneath.
-- **Vanilla-friendly:** Keeps standard hitboxes and server behavior completely intact.
+## 📁 Repository Structure
+- `Jans-Signs-on-Slabs-Forge-1.20.4/` — Forge 1.20.4 source code
+- `Jans-Signs-on-Slabs-Fabric-1.20.4/` — Fabric 1.20.4 source code
 
-## Installation
-1. Install **Minecraft Forge** for **1.20.4**.
-2. Download the latest `.jar` file of **Jan's Signs on Slabs**.
-3. Drop it into your `.minecraft/mods` folder and launch the game!
-Have Fun :)
+## 📄 License
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
