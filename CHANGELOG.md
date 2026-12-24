@@ -1,19 +1,20 @@
 # Changelog
 
 All notable changes to **Jan's Signs on Slabs** will be documented in this file.
-# Changelog
 
-## [1.0.2] - 2026-12-23
-### Fixed
-- Added missing `pack.mcmeta` (`pack_format: 22`) so Forge loads the mod cleanly without showing a `ResourcePackInfo` warning on startup.
+## [1.0.2] - 2026-12-24
+### Added
+- **Fabric 1.20.4 Support:** Added full support for **Fabric 1.20.4** (`jans-signs-on-slabs-Fabric-1.20.4-1.0.2.jar`) with zero external dependencies (no Fabric API required).
+- **Multi-Loader Repository Structure:** Organized Forge and Fabric builds into dedicated subprojects (`Jans-Signs-on-Slabs-Forge-1.20.4` and `Jans-Signs-on-Slabs-Fabric-1.20.4`).
+- **Clean Forge Startup:** Added `pack.mcmeta` (`pack_format: 22`) so Forge 1.20.4 loads the mod cleanly without a `ResourcePackInfo` warning screen.
+
+### Changed
+- Standardized the main mod icon (`icon.png`) across all platforms.
 
 ## [1.0.1] - 2026-12-23
 ### Fixed
-- Fixed JAR packaging and Gradle build configuration so `mods.toml`, mixins, and compiled mod classes are properly bundled into the release JAR.
-- Updated output JAR naming to `jans-signs-on-slabs-Forge-1.20.4-1.0.1.jar`.
+- Fixed Mixin target method signature for `SignRenderer.render(...)` in Minecraft 1.20.4.
 
 ## [1.0.0] - 2026-12-23
 ### Added
-- Initial release of **Jan's Signs on Slabs** for Minecraft **1.20.4** (Forge).
-- Visually lowers standing signs placed on bottom slabs by 0.5 blocks so they sit flush instead of floating.
-- Client-side only implementation (works on vanilla and modded servers without server-side installation).
+- Initial release for **Minecraft Forge 1.20.4**: lowers standing signs placed on bottom slabs by `0.5` blocks on the client side.
