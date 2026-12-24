@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "slabsigns",
+  "version": "1.0.2",
+  "name": "Jan's Signs on Slabs",
+  "description": "Lowers standing signs placed on bottom slabs by 0.5 blocks so they sit flush instead of floating.",
+  "authors": [
+    "Jandeboxi"
+  ],
+  "contact": {
+    "sources": "https://github.com"
+  },
+  "license": "MIT",
+  "environment": "client",
+  "mixins": [
+    "slabsigns.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.4",
+    "java": ">=17"
+  }
+}
