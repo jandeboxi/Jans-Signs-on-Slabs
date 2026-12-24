@@ -10,12 +10,19 @@ base {
     archivesName = 'jans-signs-on-slabs-Fabric-1.20.4'
 }
 
-java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+java {
+    sourceCompatibility = JavaVersion.VERSION_17
+    targetCompatibility = JavaVersion.VERSION_17
+}
 
 dependencies {
     minecraft "com.mojang:minecraft:1.20.4"
     mappings loom.officialMojangMappings()
     modImplementation "net.fabricmc:fabric-loader:0.15.11"
+}
+
+tasks.withType(JavaCompile).configureEach {
+    it.options.release = 17
 }
 
 tasks.named('jar', Jar).configure {
