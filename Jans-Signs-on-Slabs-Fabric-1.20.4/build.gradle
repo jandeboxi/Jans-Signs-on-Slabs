@@ -19,7 +19,7 @@ dependencies {
 }
 
 tasks.named('jar', Jar).configure {
-    from(rootProject.file("LICENSE")) {
+    from(file("../LICENSE")) {
         rename { "${it}_${project.base.archivesName.get()}" }
     }
 }
