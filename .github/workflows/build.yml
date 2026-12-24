@@ -31,7 +31,9 @@ jobs:
     runs-on: ubuntu-22.04
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-java@v4
+      - name: Set up JDK 21
+        id: java21
+        uses: actions/setup-java@v4
         with:
           java-version: '21'
           distribution: 'temurin'
@@ -41,6 +43,8 @@ jobs:
           cache-disabled: true
       - name: Build Fabric 1.20.4
         working-directory: Jans-Signs-on-Slabs-Fabric-1.20.4
+        env:
+          JAVA_HOME: ${{ steps.java21.outputs.path }}
         run: gradle build
       - name: Upload Fabric JAR
         uses: actions/upload-artifact@v4
