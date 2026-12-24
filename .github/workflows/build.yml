@@ -1,4 +1,4 @@
-name: Build Forge Mod
+name: Build All Mods
 
 on:
   push:
@@ -23,11 +23,11 @@ jobs:
           gradle-version: '8.5'
           cache-disabled: true
 
-      - name: Build Mod
+      - name: Build All Versions
         run: gradle build
 
-      - name: Upload Mod JAR
+      - name: Upload Mod JARs
         uses: actions/upload-artifact@v4
         with:
-          name: Jans-Signs-on-Slabs-1.20.4
-          path: build/libs/*.jar
+          name: Jans-Signs-on-Slabs-All-Versions
+          path: '*/build/libs/*.jar'
