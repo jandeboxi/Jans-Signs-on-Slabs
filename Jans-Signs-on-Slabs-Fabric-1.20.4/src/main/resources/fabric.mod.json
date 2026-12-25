@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "id": "slabsigns",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "name": "Jan's Signs on Slabs",
-  "description": "Lowers standing signs placed on bottom slabs by 0.5 blocks so they sit flush instead of floating.",
+  "description": "Lowers standing signs placed on bottom slabs by 0.5 blocks (including hitbox) and prevents floating block placement on top of lowered signs.",
   "authors": [
     "Jandeboxi"
   ],
@@ -11,7 +11,7 @@
     "sources": "https://github.com"
   },
   "license": "MIT",
-  "environment": "client",
+  "environment": "*",
   "mixins": [
     "slabsigns.mixins.json"
   ],
