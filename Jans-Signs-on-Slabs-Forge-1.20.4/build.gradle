@@ -32,12 +32,12 @@ dependencies {
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
 
-tasks.named('processResources', ProcessResources).configure {
-    duplicatesStrategy = DuplicatesStrategy.INCLUDE
-}
-
 tasks.named('jar', Jar).configure {
     duplicatesStrategy = DuplicatesStrategy.INCLUDE
+    from(file("src/main/resources/META-INF/mods.toml")) {
+        into("META-INF")
+    }
+    from(file("src/main/resources/icon.png"))
     manifest {
         attributes([
             "Specification-Title"     : "slabsigns",
