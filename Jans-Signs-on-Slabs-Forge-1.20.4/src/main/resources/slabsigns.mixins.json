@@ -4,6 +4,9 @@
   "package": "com.jan.slabsigns.mixin",
   "compatibilityLevel": "JAVA_17",
   "refmap": "slabsigns.refmap.json",
+  "mixins": [
+    "StandingSignBlockMixin"
+  ],
   "client": [
     "SignRendererMixin"
   ],
