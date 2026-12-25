@@ -32,7 +32,12 @@ dependencies {
     annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
 }
 
+tasks.named('processResources', ProcessResources).configure {
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
+}
+
 tasks.named('jar', Jar).configure {
+    duplicatesStrategy = DuplicatesStrategy.INCLUDE
     manifest {
         attributes([
             "Specification-Title"     : "slabsigns",
